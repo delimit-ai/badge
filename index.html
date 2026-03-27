@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delimit Governance Badges</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      padding: 40px 20px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 { color: #f0f6fc; margin-bottom: 8px; }
+    .subtitle { color: #8b949e; margin-bottom: 32px; }
+    .badge-section {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .badge-section h2 { color: #f0f6fc; font-size: 16px; margin-bottom: 12px; }
+    .badge-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .badge-row img { flex-shrink: 0; }
+    code {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 12px;
+      color: #79c0ff;
+      word-break: break-all;
+    }
+    pre {
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 12px;
+      overflow-x: auto;
+      font-size: 13px;
+      color: #79c0ff;
+      margin-top: 8px;
+    }
+    .copy-btn {
+      background: #21262d;
+      border: 1px solid #30363d;
+      color: #c9d1d9;
+      padding: 4px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .copy-btn:hover { background: #30363d; }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { margin-top: 40px; text-align: center; color: #8b949e; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>Delimit Governance Badges</h1>
+  <p class="subtitle">Add a governance status badge to your README in one line.</p>
+
+  <div class="badge-section">
+    <h2>Status Badges</h2>
+    <div class="badge-row">
+      <img src="pass.svg" alt="governance passing" />
+      <code>pass.svg</code>
+      <button class="copy-btn" onclick="copy('[![API Governance](https://delimit-ai.github.io/badge/pass.svg)](https://github.com/marketplace/actions/delimit-api-governance)')">Copy</button>
+    </div>
+    <div class="badge-row">
+      <img src="fail.svg" alt="breaking changes" />
+      <code>fail.svg</code>
+      <button class="copy-btn" onclick="copy('[![API Governance](https://delimit-ai.github.io/badge/fail.svg)](https://github.com/marketplace/actions/delimit-api-governance)')">Copy</button>
+    </div>
+    <div class="badge-row">
+      <img src="unknown.svg" alt="not configured" />
+      <code>unknown.svg</code>
+      <button class="copy-btn" onclick="copy('[![API Governance](https://delimit-ai.github.io/badge/unknown.svg)](https://github.com/marketplace/actions/delimit-api-governance)')">Copy</button>
+    </div>
+  </div>
+
+  <div class="badge-section">
+    <h2>Score Badges</h2>
+    <div class="badge-row">
+      <img src="score-100.svg" alt="score 100" />
+      <code>score-100.svg</code>
+      <button class="copy-btn" onclick="copy('[![API Governance](https://delimit-ai.github.io/badge/score-100.svg)](https://github.com/marketplace/actions/delimit-api-governance)')">Copy</button>
+    </div>
+    <div class="badge-row">
+      <img src="score-80.svg" alt="score 80" />
+      <code>score-80.svg</code>
+      <button class="copy-btn" onclick="copy('[![API Governance](https://delimit-ai.github.io/badge/score-80.svg)](https://github.com/marketplace/actions/delimit-api-governance)')">Copy</button>
+    </div>
+    <div class="badge-row">
+      <img src="score-60.svg" alt="score 60" />
+      <code>score-60.svg</code>
+      <button class="copy-btn" onclick="copy('[![API Governance](https://delimit-ai.github.io/badge/score-60.svg)](https://github.com/marketplace/actions/delimit-api-governance)')">Copy</button>
+    </div>
+  </div>
+
+  <div class="badge-section">
+    <h2>Quick Start</h2>
+    <p>Add this to your <code>README.md</code>:</p>
+    <pre>[![API Governance](https://delimit-ai.github.io/badge/pass.svg)](https://github.com/marketplace/actions/delimit-api-governance)</pre>
+    <p style="margin-top: 12px;">Then set up the <a href="https://github.com/marketplace/actions/delimit-api-governance">Delimit GitHub Action</a> to enforce API governance on every PR.</p>
+  </div>
+
+  <div class="footer">
+    <p><a href="https://delimit.ai">delimit.ai</a> &mdash; API governance for every pull request</p>
+  </div>
+
+  <script>
+    function copy(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = event.target;
+        btn.textContent = 'Copied!';
+        setTimeout(() => btn.textContent = 'Copy', 1500);
+      });
+    }
+  </script>
+</body>
+</html>
